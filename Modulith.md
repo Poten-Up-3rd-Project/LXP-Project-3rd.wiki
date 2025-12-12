@@ -2,3 +2,6 @@
 
 # Enrollment Bounded Context
 <img width="658" height="324" alt="image" src="https://github.com/user-attachments/assets/473c7220-daf9-4417-abda-09989be8ee03" />
+
+# Enrollment PortIn/PortOut
+<img width="772" height="242" alt="image" src="https://github.com/user-attachments/assets/13e5f048-bdcd-41e0-9798-d8e377e80e46" />
