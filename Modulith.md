@@ -5,3 +5,6 @@
 
 # Enrollment PortIn/PortOut
 <img width="772" height="242" alt="image" src="https://github.com/user-attachments/assets/13e5f048-bdcd-41e0-9798-d8e377e80e46" />
+
+# Hexagonal Architecture
+<img width="1132" height="626" alt="image" src="https://github.com/user-attachments/assets/214575b0-dd3a-49b1-9e97-7ba07e4503cf" />
